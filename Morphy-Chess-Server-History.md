@@ -1,0 +1,3 @@
+Morphy Chess Server was started back in December of 2009 by cday on FICS (freechess.org). johnthegreat on FICS joined the project soon after, and was the primary committer by the start of 2010. The project initially used Subversion (SVN) for source control. After periods of active development, the project went inactive in January 2012 and was not picked up again until September 2016, when it was migrated to use Git and hosted on GitHub.
+
+You can be a part of Morphy Chess Server history! Contribute.
